@@ -4,6 +4,8 @@
 
 Finovix is a personal finance dashboard for tracking spending, planning savings and comparing investments. Record transactions or import a bank statement, then use the dashboard to see how your spending affects your goals.
 
+![Finovix demo dashboard showing income, expenses, savings, a six-month cash flow chart and FinoChat](assets/dashboard.png)
+
 ## What you can do
 
 - **Track cash flow** — review income and expenses by category, set budgets and explore spending trends.
