@@ -78,7 +78,7 @@ function demo() {
   return {
     theme: "Dark",
     currency: "INR",
-    name: "Arjun Mehta",
+    name: "Vikas Prabhakaran",
     tx,
     plan: [
       { title: "Laptop deposit", amount: 5000, type: "Expense", date: forecastDate(2) },

@@ -13,6 +13,16 @@ Finovix is a personal finance dashboard for tracking spending, planning savings 
 - **Follow markets** — explore price charts, stock comparisons and financial news.
 - **Ask FinoChat** — get AI explanations and optionally share an aggregate financial summary for a plan review. Core calculations work without Gemini.
 
+## Screenshots
+
+Select any screenshot to view it at full size. The demo workspace uses sample financial records and simulated market prices.
+
+| Login | FinoChat |
+| --- | --- |
+| [![Sign in, create an account or explore as a guest](assets/login.png)](assets/login.png) | [![FinoChat prompts, language selection and summary sharing](assets/finochat.png)](assets/finochat.png) |
+| **Savings Goals** | **Investment Insights** |
+| [![Savings progress and monthly contributions for four goals](assets/savings-goals.png)](assets/savings-goals.png) | [![Sample candlestick chart and portfolio allocation](assets/investment-insights.png)](assets/investment-insights.png) |
+
 ## Run locally
 
 Use Node.js 22.13 or later, npm and a reachable MongoDB instance. For Atlas, create a database user with read and write access to the Finovix database and allow your development IP in Network Access.
