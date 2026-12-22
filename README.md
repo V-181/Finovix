@@ -13,6 +13,23 @@ Finovix is a personal finance dashboard for tracking spending, planning savings 
 - **Follow markets** — explore price charts, stock comparisons and financial news.
 - **Ask FinoChat** — get AI explanations and optionally share an aggregate financial summary for a plan review. Core calculations work without Gemini.
 
+## Our Team
+
+🥉 **Team Knights** won **third place** and **₹3,500** at **PU Digital Hackathon 2.0** for Finovix, our AI-based personal finance assistant. We competed in the AI, Automation and Intelligent Applications track.
+
+**Team leader** · Shoriya Saxena
+
+**Team members**
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="https://github.com/V-181"><img src="https://github.com/V-181.png?size=160" width="80" height="80" alt="Vikas Prabhakaran"><br><strong>Vikas Prabhakaran</strong></a></td>
+    <td align="center" width="25%"><a href="https://github.com/rozelthegod"><img src="https://github.com/rozelthegod.png?size=160" width="80" height="80" alt="Rozel Jain"><br><strong>Rozel Jain</strong></a></td>
+    <td align="center" width="25%"><a href="https://github.com/rajpurohitkunal-singh"><img src="https://github.com/rajpurohitkunal-singh.png?size=160" width="80" height="80" alt="Kunal Singh Rajpurohit"><br><strong>Kunal Singh Rajpurohit</strong></a></td>
+    <td align="center" width="25%"><a href="https://github.com/Nishtharerakins07"><img src="https://github.com/Nishtharerakins07.png?size=160" width="80" height="80" alt="Nishtha Rajput"><br><strong>Nishtha Rajput</strong></a></td>
+  </tr>
+</table>
+
 ## Screenshots
 
 Select any screenshot to view it at full size. The screenshots use sample financial records, simulated market prices and fictional alerts and news stories.
