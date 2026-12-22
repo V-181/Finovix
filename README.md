@@ -17,16 +17,15 @@ Finovix is a personal finance dashboard for tracking spending, planning savings 
 
 🥉 **Team Knights** won **third place** and **₹3,500** at **PU Digital Hackathon 2.0** for Finovix, our AI-based personal finance assistant. We competed in the AI, Automation and Intelligent Applications track.
 
-<a href="https://github.com/Klaus240"><img src="https://avatars.githubusercontent.com/u/211489011?v=4&amp;s=160" width="80" height="80" alt="Shoriya Saxena"><br><strong>Shoriya Saxena</strong></a><br>Team leader
-
 **Team members**
 
 <table>
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/V-181"><img src="https://github.com/V-181.png?size=160" width="80" height="80" alt="Vikas Prabhakaran"><br><strong>Vikas Prabhakaran</strong></a></td>
-    <td align="center" width="25%"><a href="https://github.com/rozelthegod"><img src="https://github.com/rozelthegod.png?size=160" width="80" height="80" alt="Rozel Jain"><br><strong>Rozel Jain</strong></a></td>
-    <td align="center" width="25%"><a href="https://github.com/rajpurohitkunal-singh"><img src="https://github.com/rajpurohitkunal-singh.png?size=160" width="80" height="80" alt="Kunal Singh Rajpurohit"><br><strong>Kunal Singh Rajpurohit</strong></a></td>
-    <td align="center" width="25%"><a href="https://github.com/Nishtharerakins07"><img src="https://github.com/Nishtharerakins07.png?size=160" width="80" height="80" alt="Nishtha Rajput"><br><strong>Nishtha Rajput</strong></a></td>
+    <td align="center" width="20%"><a href="https://github.com/V-181"><img src="https://github.com/V-181.png?size=160" width="80" height="80" alt="Vikas Prabhakaran"><br><strong>Vikas Prabhakaran</strong></a></td>
+    <td align="center" width="20%"><a href="https://github.com/rozelthegod"><img src="https://github.com/rozelthegod.png?size=160" width="80" height="80" alt="Rozel Jain"><br><strong>Rozel Jain</strong></a></td>
+    <td align="center" width="20%"><a href="https://github.com/rajpurohitkunal-singh"><img src="https://github.com/rajpurohitkunal-singh.png?size=160" width="80" height="80" alt="Kunal Singh Rajpurohit"><br><strong>Kunal Singh Rajpurohit</strong></a></td>
+    <td align="center" width="20%"><a href="https://github.com/Nishtharerakins07"><img src="https://github.com/Nishtharerakins07.png?size=160" width="80" height="80" alt="Nishtha Rajput"><br><strong>Nishtha Rajput</strong></a></td>
+    <td align="center" width="20%"><a href="https://github.com/Klaus240"><img src="https://avatars.githubusercontent.com/u/211489011?v=4&amp;s=160" width="80" height="80" alt="Shoriya Saxena"><br><strong>Shoriya Saxena</strong></a></td>
   </tr>
 </table>
 
