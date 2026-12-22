@@ -17,7 +17,7 @@ Finovix is a personal finance dashboard for tracking spending, planning savings 
 
 🥉 **Team Knights** won **third place** and **₹3,500** at **PU Digital Hackathon 2.0** for Finovix, our AI-based personal finance assistant. We competed in the AI, Automation and Intelligent Applications track.
 
-**Team leader** · Shoriya Saxena
+<a href="https://github.com/Klaus240"><img src="https://avatars.githubusercontent.com/u/211489011?v=4&amp;s=160" width="80" height="80" alt="Shoriya Saxena"><br><strong>Shoriya Saxena</strong></a><br>Team leader
 
 **Team members**
 
