@@ -15,13 +15,19 @@ Finovix is a personal finance dashboard for tracking spending, planning savings 
 
 ## Screenshots
 
-Select any screenshot to view it at full size. The demo workspace uses sample financial records and simulated market prices.
+Select any screenshot to view it at full size. The screenshots use sample financial records, simulated market prices and fictional alerts and news stories.
+
+**My Plans**
+
+[![Monthly budgets with spending limits and progress by category](assets/my-plans.png)](assets/my-plans.png)
 
 | Login | FinoChat |
 | --- | --- |
 | [![Sign in, create an account or explore as a guest](assets/login.png)](assets/login.png) | [![FinoChat prompts, language selection and summary sharing](assets/finochat.png)](assets/finochat.png) |
 | **Savings Goals** | **Investment Insights** |
 | [![Savings progress and monthly contributions for four goals](assets/savings-goals.png)](assets/savings-goals.png) | [![Sample candlestick chart and portfolio allocation](assets/investment-insights.png)](assets/investment-insights.png) |
+| **Scam Alerts** | **Business News** |
+| [![Scam Alerts showing warning signs and protective steps](assets/scam-alerts.png)](assets/scam-alerts.png) | [![Business News showing industry filters and story summaries](assets/business-news.png)](assets/business-news.png) |
 
 ## Run locally
 
