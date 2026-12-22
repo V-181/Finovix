@@ -1,0 +1,21 @@
+{
+  "name": "finovix-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "dev": "node --env-file-if-exists=.env --watch server.mjs",
+    "check": "node --check server.mjs && node --check js/storage.js && node --check js/app.js && node --check js/login.js"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.1",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5"
+  }
+}
